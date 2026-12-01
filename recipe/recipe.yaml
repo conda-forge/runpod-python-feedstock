@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.4.0"
+  version: "2.4.1"
 
 package:
   name: runpod-python
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/r/runpod/runpod-${{ version }}.tar.gz
-  sha256: 6af5e7a87679e1eb4d0d8436168e3328359addd3fd7dcfe367295a758e18e5c4
+  sha256: becce598cb566498adeada4fd41c6b4212ee6848a37e05535c744e5d154c7629
 
 build:
   number: 0
