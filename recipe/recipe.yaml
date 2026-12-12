@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.4.1"
+  version: "2.5.0"
 
 package:
   name: runpod-python
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/r/runpod/runpod-${{ version }}.tar.gz
-  sha256: becce598cb566498adeada4fd41c6b4212ee6848a37e05535c744e5d154c7629
+  sha256: aa2f131066b2f3347c040b729e6ec381bafbbbb12f27b4881e73495639adbd37
 
 build:
   number: 0
@@ -40,6 +40,7 @@ requirements:
     - fastapi >=0.162.5
     - filelock >=3.0.0
     - inquirerpy ==0.3.4
+    - opentelemetry-api <1.46
     - packaging >=26.3
     - paramiko >=5.1.0
     - pathspec >=1.1.1
